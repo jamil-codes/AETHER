@@ -1,0 +1,190 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1rem 0;
+  transition: background 0.4s var(--ease-out), padding 0.4s var(--ease-out), backdrop-filter 0.4s, box-shadow 0.4s;
+}
+.scrolled {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px) saturate(1.4);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  padding: 0.625rem 0;
+  box-shadow: 0 1px 0 var(--border), 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.desktop {
+  display: flex;
+  gap: 1.75rem;
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: color 0.3s;
+  position: relative;
+}
+.link::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 0.3s var(--ease-out);
+}
+.link:hover { color: var(--text-primary); }
+.link:hover::after { width: 100%; }
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cta {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bg-primary);
+  background: var(--accent);
+  padding: 0.5rem 1.125rem;
+  border-radius: var(--radius-sm);
+  transition: all 0.3s var(--ease-out);
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+.cta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 16px var(--accent-glow-strong);
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  transition: border-color 0.3s, background 0.3s;
+}
+.burger:hover { border-color: var(--accent); background: var(--bg-elevated); }
+.burger span {
+  display: block;
+  width: 14px;
+  height: 1.5px;
+  background: var(--text-primary);
+  transition: transform 0.3s var(--ease-out), opacity 0.3s;
+  border-radius: 1px;
+}
+.burger.open span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; }
+.burger.open span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+@media (min-width: 1025px) {
+  .mobile { display: none; }
+}
+
+@media (max-width: 1024px) {
+  .desktop { display: none; }
+  .cta { display: none; }
+  .burger { display: flex; }
+
+  .mobile {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    background: var(--bg-primary);
+    z-index: 999;
+    flex-direction: column;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s var(--ease-out);
+  }
+  .mobileOpen {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .mobileClose {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    transition: color 0.3s, border-color 0.3s, transform 0.3s;
+  }
+  .mobileClose:hover {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    transform: rotate(90deg);
+  }
+
+  .mobile nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 1.25rem;
+  }
+  .mobileLink {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    transition: color 0.3s, transform 0.3s;
+  }
+  .mobileLink:hover {
+    color: var(--accent);
+    transform: scale(1.05);
+  }
+  .mobileCta {
+    margin-top: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bg-primary);
+    background: var(--accent);
+    padding: 0.875rem 2rem;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 4px 16px var(--accent-glow);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .mobileCta:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 24px var(--accent-glow-strong);
+  }
+}
+
+@media (max-width: 768px) {
+  .inner { padding: 0 var(--space-md); }
+}
