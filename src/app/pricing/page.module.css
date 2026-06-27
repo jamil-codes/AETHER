@@ -173,3 +173,18 @@
 @media (max-width: 1024px) {
   .grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
 }
+@media (max-width: 768px) {
+  .hero { padding: calc(var(--space-2xl) + 60px) 0 var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
+  .heroSubtitle { font-size: 1rem; }
+  .tiers { padding: var(--space-lg) 0 var(--space-2xl); }
+  .grid { max-width: 100%; }
+  .tier { padding: 1.75rem; }
+  .tierPrice { font-size: 2rem; }
+  .faq { padding: var(--space-2xl) 0; }
+}
+@media (max-width: 480px) {
+  .hero { padding: calc(var(--space-xl) + 50px) 0 var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
+  .tier { padding: 1.25rem; }
+}

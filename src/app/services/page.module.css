@@ -119,5 +119,18 @@
   .processGrid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
+  .hero { padding: calc(var(--space-2xl) + 60px) 0 var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
+  .heroSubtitle { font-size: 1rem; }
+  .services { padding: var(--space-lg) 0 var(--space-2xl); }
+  .card { padding: 1.5rem; }
+  .cardTitle { font-size: 1.25rem; }
+  .process { padding: var(--space-2xl) 0; }
   .processGrid { grid-template-columns: 1fr; }
+  .processStep { text-align: left; display: flex; gap: 1rem; align-items: flex-start; }
+  .stepNumber { font-size: 2rem; margin-bottom: 0; flex-shrink: 0; }
+}
+@media (max-width: 480px) {
+  .hero { padding: calc(var(--space-xl) + 50px) 0 var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
 }

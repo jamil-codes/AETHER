@@ -49,5 +49,11 @@
   margin-bottom: 1.5rem;
 }
 @media (max-width: 768px) {
+  .hero { padding: calc(var(--space-2xl) + 60px) 0 var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
   .content { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+}
+@media (max-width: 480px) {
+  .hero { padding: calc(var(--space-xl) + 50px) 0 var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
 }

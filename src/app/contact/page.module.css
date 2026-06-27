@@ -152,4 +152,18 @@
   font-size: 1rem;
   line-height: 1.7;
 }
-@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+@media (max-width: 768px) {
+  .hero { padding: calc(var(--space-2xl) + 60px) 0 var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
+  .heroSubtitle { font-size: 1rem; }
+  .contact { padding: var(--space-lg) 0 var(--space-2xl); }
+  .grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .info { flex-direction: row; flex-wrap: wrap; gap: 1.5rem; }
+  .infoBlock { min-width: calc(50% - 0.75rem); }
+}
+@media (max-width: 480px) {
+  .hero { padding: calc(var(--space-xl) + 50px) 0 var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
+  .info { flex-direction: column; }
+  .infoBlock { min-width: 100%; }
+}

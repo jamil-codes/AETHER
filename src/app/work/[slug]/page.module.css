@@ -109,8 +109,14 @@
   margin-bottom: 0.25rem;
 }
 @media (max-width: 768px) {
+  .hero { padding: var(--space-2xl) var(--space-md) var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
   .contentGrid { grid-template-columns: 1fr; }
   .sectionGrid { grid-template-columns: 1fr; gap: 0.75rem; }
-  .coverWrapper { border-radius: var(--radius-lg); }
+  .coverWrapper { border-radius: var(--radius-lg); min-height: 200px; }
   .navInner { flex-direction: column; gap: 1.5rem; text-align: center; }
+}
+@media (max-width: 480px) {
+  .hero { padding: var(--space-xl) var(--space-sm) var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
 }

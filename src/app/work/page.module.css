@@ -104,5 +104,15 @@
   line-height: 1.6;
 }
 @media (max-width: 768px) {
+  .hero { padding: calc(var(--space-2xl) + 60px) 0 var(--space-lg); }
+  .heroTitle { font-size: clamp(2rem, 6vw, 3rem); }
+  .heroSubtitle { font-size: 1rem; }
+  .filters { gap: 0.375rem; }
+  .filterBtn { font-size: 0.625rem; padding: 0.375rem 0.75rem; }
   .grid { grid-template-columns: 1fr; }
+  .cardContent { padding: 1.25rem; }
+}
+@media (max-width: 480px) {
+  .hero { padding: calc(var(--space-xl) + 50px) 0 var(--space-md); }
+  .heroTitle { font-size: clamp(1.75rem, 7vw, 2.5rem); }
 }
