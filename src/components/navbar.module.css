@@ -127,14 +127,10 @@
 /* Mobile overlay */
 .mobileOverlay {
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset: 0;
     background: var(--bg-primary);
     z-index: 10000;
     flex-direction: column;
-    height: fit-content;
     overflow-y: auto;
 }
 
@@ -165,7 +161,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-height: min-content;
+    min-height: 100vh;
     padding: 6rem 1.25rem 2rem;
     gap: 1.25rem;
 }
@@ -225,7 +221,7 @@
     }
 
     .burger {
-        display: flex;
+;
     }
 }
 

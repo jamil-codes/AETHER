@@ -7,7 +7,7 @@ import { TiltCard } from "@/components/tilt-card";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Insights — AETHER",
+  title: "Insights",
   description: "Essays, case studies, and perspectives on design, engineering, and the future of digital experiences from the AETHER team.",
   openGraph: { title: "Insights — AETHER", description: "Essays, case studies, and perspectives on design, engineering, and the future of digital experiences from the AETHER team.", images: ["/og-image.svg"] },
 };

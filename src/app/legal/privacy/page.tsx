@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — AETHER",
+  title: "Privacy Policy",
   description: "AETHER's privacy policy explains how we collect, use, and protect your personal information in accordance with GDPR.",
 };
 

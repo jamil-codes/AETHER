@@ -4,7 +4,7 @@ import { ScrollReveal } from "@/components/scroll-reveal";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Contact — AETHER",
+  title: "Contact",
   description: "Start a project with AETHER. Tell us about your vision and we'll get back to you within 24 hours with a tailored proposal.",
   openGraph: { title: "Contact — AETHER", description: "Start a project with AETHER. Tell us about your vision and we'll get back to you within 24 hours with a tailored proposal.", images: ["/og-image.svg"] },
 };

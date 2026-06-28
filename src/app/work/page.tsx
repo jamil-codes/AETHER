@@ -8,7 +8,7 @@ import { Magnetic } from "@/components/magnetic";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Work — AETHER",
+  title: "Work",
   description: "Explore AETHER's portfolio of award-winning digital experiences — from fintech platforms to healthcare ecosystems and headless commerce.",
   openGraph: { title: "Work — AETHER", description: "Explore AETHER's portfolio of award-winning digital experiences — from fintech platforms to healthcare ecosystems and headless commerce.", images: ["/og-image.svg"] },
 };

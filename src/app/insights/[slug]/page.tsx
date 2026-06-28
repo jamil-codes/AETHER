@@ -15,17 +15,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = ARTICLES.find((a) => a.slug === slug);
   if (!article) return {};
   return {
-    title: `${article.title} — AETHER`,
+    title: `${article.title}`,
     description: article.excerpt,
     openGraph: {
-      title: `${article.title} — AETHER`,
+      title: `${article.title}`,
       description: article.excerpt,
       type: "article",
       images: [{ url: article.coverImage, width: 1400, height: 700, alt: article.title }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${article.title} — AETHER`,
+      title: `${article.title}`,
       description: article.excerpt,
       images: [article.coverImage],
     },

@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Terms of Service — AETHER",
+  title: "Terms of Service",
   description: "Terms of service governing your use of the AETHER website and related services.",
 };
 
